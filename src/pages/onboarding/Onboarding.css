@@ -1,0 +1,314 @@
+/* frontend/src/pages/onboarding/Onboarding.css */
+
+/* --- Onboarding Flow Styles --- */
+.onboarding-container {
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  padding: 2rem;
+}
+
+.onboarding-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+.onboarding-container > p {
+  font-size: 1.2rem;
+  color: #6b7280;
+  margin-bottom: 3rem;
+}
+
+/* --- Role Selection Specific Styles --- */
+.role-options {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+.role-card {
+  flex-basis: 300px;
+  padding: 2.5rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+.role-card:hover {
+  border-color: #4f46e5;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+.role-icon {
+  font-size: 3rem;
+  color: #4f46e5;
+  margin-bottom: 1.5rem;
+}
+.role-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+.role-card p {
+  color: #6b7280;
+}
+
+/* --- Photo Upload & Action Buttons --- */
+.photo-uploader {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+#photo-upload {
+  display: none;
+}
+.photo-upload-label {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 3px dashed #d1d5db;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+  background-color: #f0f4f8;
+  transition: all 0.3s ease;
+}
+.photo-upload-label:hover {
+  border-color: #4f46e5;
+  background-color: #eef2ff;
+}
+.photo-upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #6b7280;
+}
+.photo-upload-placeholder svg {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.photo-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.onboarding-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 3rem;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.btn {
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background-color: #4f46e5;
+  color: white;
+}
+.btn-primary:disabled {
+  background-color: #a5b4fc;
+  cursor: not-allowed;
+}
+.btn-secondary {
+  background-color: transparent;
+  color: #6b7280;
+  border: 2px solid #e5e7eb;
+}
+.btn-secondary:hover {
+  background-color: #f9fafb;
+}
+
+/* --- Profile Details & Input Fields --- */
+.onboarding-container .form-group {
+  text-align: left;
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.onboarding-container .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+.onboarding-input, .onboarding-textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+.onboarding-textarea {
+    resize: vertical;
+}
+
+/* --- Skills Selection Page --- */
+.skills-select-container {
+    text-align: left;
+}
+.skills-select__control {
+    border-radius: 8px !important;
+    padding: 0.4rem !important;
+    border: 1px solid #d1d5db !important;
+}
+.skills-select__control--is-focused {
+    border-color: #4f46e5 !important;
+    box-shadow: 0 0 0 1px #4f46e5 !important;
+}
+.skills-select__multi-value {
+    background-color: #eef2ff !important;
+    border-radius: 6px !important;
+}
+.skills-select__multi-value__label {
+    color: #4f46e5 !important;
+    font-weight: 500 !important;
+}
+.skills-select__group-heading {
+    color: #6b7280;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* --- Experience, Education, Certification Pages --- */
+.experience-card, .education-card, .certification-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.experience-card .onboarding-input, .education-card .onboarding-input, .certification-card .onboarding-input,
+.experience-card .onboarding-textarea, .education-card .onboarding-textarea, .certification-card .onboarding-textarea {
+    margin-bottom: 1rem;
+}
+.date-inputs {
+    display: flex;
+    gap: 1rem;
+}
+.add-more-btn, .remove-btn {
+    background: none;
+    border: none;
+    color: #4f46e5;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.5rem;
+    font-size: 1rem;
+    display: block;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+.remove-btn {
+    color: #e74c3c;
+    margin-left: auto;
+    margin-right: 0;
+    text-align: right;
+}
+.fresher-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    gap: 0.5rem;
+}
+.fresher-checkbox label {
+    font-weight: 600;
+}
+
+/* frontend/src/pages/onboarding/Onboarding.css */
+
+/* --- NAYE STYLES FOR CERTIFICATION IMAGE UPLOAD --- */
+
+.certification-card.with-image {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.cert-details {
+    flex: 1;
+}
+
+.cert-image-uploader {
+    flex-shrink: 0;
+    width: 150px;
+    height: 100px;
+    position: relative;
+}
+
+.cert-upload-label {
+    width: 100%;
+    height: 100%;
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: #6b7280;
+    background-color: #f9fafb;
+    transition: all 0.2s ease;
+}
+
+.cert-upload-label:hover {
+    border-color: #4f46e5;
+    background-color: #eef2ff;
+}
+
+.cert-upload-label svg {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.cert-image-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* YEH AAPKE IMAGE KA ASPECT RATIO MAINTAIN KAREGA */
+    border-radius: 6px;
+}
+
+.upload-spinner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-top: 3px solid #4f46e5;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.onboarding-container.wide {
+    max-width: 900px; /* Skills page ko zyada jagah dein */
+}

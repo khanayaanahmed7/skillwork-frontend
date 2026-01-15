@@ -1,0 +1,152 @@
+/* frontend/src/layouts/Layouts.css */
+
+/* --- Main Dashboard Wrapper --- */
+.dashboard-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* Poori screen ki height lein */
+    overflow: hidden; /* Body scrollbar ko hatayein */
+}
+
+.dashboard-wrapper .navbar {
+    flex-shrink: 0; /* Navbar ko shrink hone se rokein */
+}
+
+.dashboard-layout {
+    display: flex;
+    flex-grow: 1; 
+    overflow: hidden; 
+}
+
+/* --- Sidebar Styles --- */
+.sidebar {
+    width: 250px;
+    flex-shrink: 0; /* Sidebar ko shrink hone se rokein */
+    background-color: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto; /* Sidebar ko scrollable banayein */
+}
+
+.sidebar-nav {
+    flex-grow: 1;
+    padding-top: 1.5rem;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+    border-left: 3px solid transparent;
+}
+
+.sidebar-nav a:hover {
+    background-color: #f9fafb;
+}
+
+.sidebar-nav a.active {
+    background-color: #eef2ff;
+    color: #4980d6;
+    border-left-color: #4980d6;
+}
+
+.sidebar-footer {
+    padding: 1.5rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.sidebar-link-button {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 0;
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+}
+.sidebar-link-button:hover{
+    color: #0056b3;
+}
+
+.logout-button-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: none;
+    border: none;
+    color: #374151;
+    font-weight: 500;
+    font-size: 1rem;
+    width: 100%;
+    text-align: left;
+    padding: 1rem 0 0 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+.logout-button-sidebar:hover {
+    color: #e74c3c;
+}
+
+
+/* --- Main Content Area --- */
+.main-content {
+    flex-grow: 1;
+    background-color: #f9fafb;
+    overflow-y: auto; /* Main content ko scrollable banayein */
+}
+
+.content-area {
+    padding: 2rem;
+}
+
+
+
+/* --- Onboarding Layout --- */
+.onboarding-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+.onboarding-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.onboarding-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.back-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: #374151;
+}
+
+.onboarding-content {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

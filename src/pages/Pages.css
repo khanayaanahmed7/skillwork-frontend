@@ -1,0 +1,854 @@
+/* frontend/src/pages/Pages.css */
+
+/* --- Complete Hero Section Styles --- */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 5%;
+  /* The background is now inherited from the body */
+  min-height: 80vh;
+  gap: 3rem; 
+}
+
+.hero-content {
+  flex-basis: 50%;
+  max-width: 600px; 
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #000000;
+  margin-bottom: 2.5rem;
+}
+
+/* --- Hero Buttons --- */
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #4980d6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.btn-sec {
+  background-color: #ffffff;
+  color: #2c3e50;
+  border: 2px solid #e0e0e0;
+}
+
+.btn-sec:hover {
+  background-color: #f8f9fa;
+  border-color: #4980d6;
+  transform: translateY(-2px);
+}
+
+/* --- Hero Image --- */
+.hero-image {
+  width: 650px;        /* Make container square */
+  height: 550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;    /* Ensures image doesn't overflow corners */
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* Maintains aspect ratio and fills container */
+  border-radius: 10%;  /* Makes image circular */
+}
+
+/* --- New Auth Page Styles --- */
+.auth-page {
+  display: flex;
+  min-height: 100vh;
+  align-items: stretch;
+  background-color: #c4d3ed; /* Light gray background */
+}
+
+.auth-branding {
+  flex-basis: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.logo-icon {
+  background-color: #4980d6; /* Professional blue for logo */
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.logo-text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.branding-tagline {
+  font-size: 1.2rem;
+  color: #000000;
+}
+
+.auth-form-container {
+  flex-basis: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #d8e3f6;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+}
+
+.auth-form h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.auth-link {
+  color: #4980d6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.auth-button {
+  width: 107%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #4980d6;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-button:hover {
+  background-color: #0056b3;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 2rem;
+  color: #6b7280;
+}
+
+/* --- Signup Page Password Field --- */
+.password-group {
+    position: relative;
+}
+
+.password-toggle-icon {
+    position: absolute;
+    top: 70%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6b7280;
+}
+
+/* --- Browse Projects Page --- */
+.projects-page {
+  padding: 2rem 5%;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.page-header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* --- NAYE STYLES for ProjectsPage Recommendations --- */
+
+.projects-section {
+    margin-bottom: 4rem;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.page-error {
+    text-align: center;
+    background-color: #fef2f2;
+    color: #dc2626;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+/* frontend/src/pages/Pages.css */
+
+/* --- Forgot Password Page Styles --- */
+.auth-success {
+    color: #155724; /* Green text */
+    background-color: #d4edda; /* Light green background */
+    padding: 0.8rem;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.form-instruction {
+    color: #6b7280;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* --- Post Project Page --- */
+.form-page-container {
+    padding: 3rem 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.project-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 110%;
+    max-width: 700px;
+}
+
+.project-form h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.project-form p {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 2.5rem;
+}
+
+.project-form textarea {
+    width: 97%;
+    padding: 0.8rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit; /* Ensures textarea uses the same font */
+}
+
+.project-form small {
+    display: block;
+    margin-top: 0.5rem;
+    color: #6b7280;
+}
+
+.project-form button{
+  width: 102%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #4980d6;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.project-form button:hover{
+  background-color: #0056b3;
+}
+
+/* --- Project Details Page --- */
+.project-details-page {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.details-header {
+  border-bottom: 1px solid #eaeaea;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.details-header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.details-budget {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #27ae60;
+}
+
+.details-content h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.details-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.apply-now-btn {
+  background-color: #4980d6;
+  color: white;
+  padding: 0.9rem 2rem;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.apply-now-btn:hover {
+  background-color: #0056b3;
+}
+/* --- Dashboard Page --- */
+.dashboard-page {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem 5%;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.dashboard-header h1 {
+    font-size: 2.2rem;
+}
+
+.view-switcher {
+    display: flex;
+    background-color: #eaf5ff;
+    border-radius: 8px;
+    padding: 0.3rem;
+}
+
+.switch-btn {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    background-color: transparent;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #34495e;
+}
+
+.switch-btn.active {
+    background-color: #4980d6;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- Professional Profile Page --- */
+.profile-page-container {
+    padding: 3rem 5%;
+    background-color: #f9fafb; /* Light gray background */
+    min-height: 80vh;
+}
+
+.profile-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.profile-avatar {
+    margin-right: 2rem;
+    color: #6b7280;
+}
+
+.profile-info h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+}
+
+.profile-headline {
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin: 0 0 0.5rem 0;
+}
+
+.profile-email {
+    font-size: 1rem;
+    color: #6b7280;
+}
+
+.edit-profile-btn {
+    margin-left: auto; /* Pushes the button to the far right */
+    background-color: transparent;
+    color: #4980d6;
+    border: 2px solid #4980d6;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-profile-btn:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+.profile-body {
+    padding: 2rem;
+}
+
+.profile-section {
+    margin-bottom: 2rem;
+}
+
+.profile-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 0.5rem;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+/* Re-using skill-tag style from ProjectCard */
+.skill-tag {
+    background-color: #eaf5ff;
+    color: #3498db;
+    padding: 0.4rem 0.9rem;
+    border-radius: 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* --- Profile Page Edit Mode Styles --- */
+.profile-input, .profile-textarea {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.profile-input {
+    font-size: 1.1rem;
+    color: #6b7280;
+}
+
+.profile-textarea {
+    line-height: 1.6;
+}
+
+.skills-select {
+    color: #333; /* react-select text color ke liye */
+}
+
+.save-btn {
+    background-color: #27ae60; /* Green color for save */
+    color: white;
+    border-color: #27ae60;
+}
+.save-btn:hover {
+    background-color: #229954;
+}
+
+/* --- Verify Email Page --- */
+.verify-email-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+    background-color: #f9fafb;
+}
+
+.verify-email-card {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    text-align: center;
+}
+
+.verify-email-card h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.verify-email-card p {
+    font-size: 1.1rem;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.verify-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+/* --- NAYE STYLES for Apply Modal Form --- */
+
+.modal-form {
+    padding-top: 1rem;
+}
+
+.modal-form .form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.modal-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+/* Yeh styles hum Dashboard.css se laa rahe hain */
+.settings-input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Padding ko width ke andar rakhega */
+}
+
+.btn-primary-settings {
+    background-color: #4f46e5;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%; /* Button ko poori width dein */
+    margin-top: 1rem;
+}
+
+/* Error/Success message ke liye styles */
+.auth-error {
+    color: #dc2626;
+    background-color: #fef2f2;
+    padding: 0.8rem;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.auth-success {
+    color: #16a34a;
+    background-color: #f0fdf4;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* --- NAYE STYLES for Public Profile Sections --- */
+
+.profile-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 0.8rem;
+}
+
+.profile-item-card {
+    background-color: #f9fafb;
+    border-left: 4px solid #4f46e5;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0 8px 8px 0;
+}
+
+.profile-item-card strong {
+    font-size: 1.1rem;
+    display: block;
+}
+
+.profile-item-card p {
+    margin: 0.25rem 0 0 0;
+    color: #6b7280;
+}
+
+.profile-item-card a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+* --- NAYE, BEHTAR STYLES for Public Profile Page --- */
+
+.public-profile-page {
+    padding: 3rem 5%;
+    background-color: #f9fafb;
+}
+
+.public-profile-page .profile-card {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.public-profile-page .profile-header {
+    position: relative;
+}
+
+.edit-profile-btn.public {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #d1d5db;
+    background-color: #ffffff;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #6b7280;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+.edit-profile-btn.public:hover {
+    background-color: #f3f4f6;
+    color: #4f46e5;
+}
+
+.public-item-card {
+    border-left: 3px solid #4f46e5;
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.public-item-card strong {
+    font-size: 1.1rem;
+    display: block;
+    font-weight: 600;
+}
+
+.public-item-card p {
+    margin: 0.25rem 0 0 0;
+    color: #6b7280;
+}
+
+.public-item-card a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+/* --- NAYE STYLES for Verification --- */
+.verified-badge {
+    color: #16a34a;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-left: 0.75rem;
+}
+.view-cert-link {
+    font-weight: 600;
+    color: #4f46e5;
+}
+
+/* --- NAYE STYLES for ExploreFreelancersPage --- */
+.explore-page {
+    padding: 2rem 5%;
+}
+.freelancer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+
+/* --- Responsive Styles --- */
+@media screen and (max-width: 768px) {
+  .hero-section {
+    flex-direction: column; /* Stack the columns vertically */
+    text-align: center;
+    padding: 2rem 5%;
+  }
+
+  .hero-content {
+    max-width: 100%; /* Allow content to take full width */
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem; /* Make heading smaller */
+  }
+
+  .hero-buttons {
+    justify-content: center; /* Center the buttons */
+  }
+
+  .hero-image {
+    margin-top: 2rem;
+  }
+}
+
+/* --- NAYE STYLES for Blog Pages --- */
+.blog-page { padding: 2rem 5%; }
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+.blog-card-link { text-decoration: none; color: inherit; }
+.blog-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s ease; }
+.blog-card:hover { transform: translateY(-5px); }
+.blog-card-image img { width: 100%; height: 200px; object-fit: cover; }
+.blog-card-content { padding: 1.5rem; }
+.blog-card-content h3 { margin: 0 0 0.5rem 0; font-size: 1.4rem; }
+.blog-card-content p { color: #6b7280; }
+
+.single-post-page .post-header-image { width: 100%; height: 400px; }
+.single-post-page .post-header-image img { width: 100%; height: 100%; object-fit: cover; }
+.post-content-container { max-width: 800px; margin: -5rem auto 4rem; background: white; border-radius: 12px; padding: 3rem; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+.post-content-container h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+.post-meta { color: #6b7280; margin-bottom: 2rem; }
+.post-body { line-height: 1.8; font-size: 1.1rem; }
+.post-body h2 { font-size: 1.8rem; margin-top: 2.5rem; }
+.post-body p { margin-bottom: 1.5rem; }
+.post-body a { color: #4f46e5; font-weight: 600; }
